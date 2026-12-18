@@ -250,7 +250,7 @@
                     function fit() {
                         var w = cvs.offsetWidth || 1100,
                             h = cvs.offsetHeight || 680,
-                            s = Math.max(window.innerWidth / w, window.innerHeight / h);
+                            s = Math.min(window.innerWidth / w, window.innerHeight / h);
                         wrapEl.style.transform = 'translate(-50%, -50%) scale(' + s + ')';
                     }
                     fit();
